@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://ymgtevelog.github.io/sitemap.xml
 Sitemap: https://ymgtevelog.github.io/yamagata_r13/sitemap.xml
+Sitemap: https://ymgtevelog.github.io/road_yuza/sitemap.xml
