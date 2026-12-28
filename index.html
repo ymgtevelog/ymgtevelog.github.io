@@ -53,6 +53,7 @@ a { color: var(--link); }
 .lead { margin: 14px 0 0; }
 .work { display: flex; gap: 14px; align-items: flex-start; background: var(--paper); border-radius: 14px; padding: 16px; box-shadow: inset 0 0 0 1px var(--line); margin: 12px 0; }
 .work img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+.work > div { min-width: 0; }
 .work h3 { margin: 0 0 4px; font-size: 17px; }
 .work p { margin: 0; font-size: 14.5px; }
 .btn { display: inline-block; margin-top: 10px; padding: 9px 16px; border-radius: 10px; background: #c8463b; color: #fff; font-weight: 700; text-decoration: none; }
@@ -63,7 +64,7 @@ a { color: var(--link); }
 .ic { width: 22px; height: 22px; flex: none; }
 .work h3 small { font-size: 13px; font-weight: 500; color: var(--muted); }
 .channel { flex-wrap: wrap; }
-.channel > div:not(.lists) { flex: 1; min-width: 0; }
+.channel > div:not(.lists) { flex: 1; }
 .lists { flex: 1 0 100%; }
 .lists h4 { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
 .lists ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; padding: 0; list-style: none; }
@@ -71,10 +72,10 @@ a { color: var(--link); }
 .lists b { display: block; font-size: 15px; text-decoration: underline; text-underline-offset: 2px; }
 .lists small { display: block; font-size: 12.5px; color: var(--muted); }
 @media (max-width: 620px) { .lists ul { grid-template-columns: 1fr; } }
+@media (max-width: 340px) { .work { gap: 10px; } .work img { width: 48px; height: 48px; } }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
 .nw { white-space: nowrap; }
 .alias { display: inline-block; }
-ul { padding-left: 1.2em; }
 footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
 </style>
 </head>
@@ -130,12 +131,12 @@ footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
     <div>
       <h3>山形たびめぐり音楽帳</h3>
       <p>山形県の市町村や食、四季をめぐるオリジナルソングのシリーズ。人気楽曲27曲のMP3を無料でダウンロードできます。全35市町村の歌の動画もまとめています。</p>
-      <a class="btn" href="/SongBook/">曲を聴く・ダウンロードする</a>
+      <div class="links">
+        <a class="btn" href="/SongBook/">曲を聴く・ダウンロードする</a>
+        <a class="btn alt" href="https://www.youtube.com/playlist?list=PLCg-62_Qkruc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#c8463b"/><path d="M9.6 7.3v9.4l7.4-4.7z" fill="#fff"/></svg>YouTube 再生リスト</a>
+      </div>
     </div>
   </div>
-  <ul>
-    <li><a href="https://www.youtube.com/playlist?list=PLCg-62_Qkruc">山形たびめぐり音楽帳（YouTube 再生リスト）</a> — 山形県の市町村をテーマにしたオリジナルソング</li>
-  </ul>
 
   <h2>お問い合わせ</h2>
   <p>メール <a href="mailto:ymgt.evelog@gmail.com">ymgt.evelog@gmail.com</a></p>
